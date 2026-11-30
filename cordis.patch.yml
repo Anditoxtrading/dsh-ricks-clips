@@ -1,0 +1,9 @@
+# dsh-ricks-clips bundle layer: registers the bundled "ricks-clips" skill.
+# Config keys and defaults (see lib/index.js Config):
+#   blender: blender        # Blender executable used for renders
+#   python:  python3        # Python executable for the assembly script
+#   ffmpeg:  ffmpeg         # ffmpeg executable for assembly
+#   mode:    FIEL           # Default Ricks mode: FIEL (measured) or MEJORADO (Bookshelf method)
+- insert:
+    - id: ricks-clips
+      name: 'dsh-ricks-clips'

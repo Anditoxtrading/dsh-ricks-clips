@@ -1,0 +1,164 @@
+{
+  "fps": 30,
+  "height": 1080,
+  "language": "en",
+  "mode": "FIEL",
+  "scenes": [
+    {
+      "camera": {
+        "duration_s": 4.5,
+        "move": "push-in",
+        "target": "el árbol junto a la carretera"
+      },
+      "character": {
+        "action": "sierra el árbol (un brazo anima, chispas en el punto de corte)",
+        "emotion": "neutral",
+        "pose": "de pie junto al árbol, sierra en mano, brazo extendido cortando",
+        "prop_3d": "sierra circular (hoja girando)"
+      },
+      "id": "01",
+      "light": "día soleado, sol duro",
+      "sfx": {
+        "file": "sierra.wav",
+        "source": "freesound.org — anotar URL y licencia exactas",
+        "t0": 1.2
+      },
+      "subtitle": [
+        "He cut",
+        "a tree",
+        "beside an",
+        "empty road,"
+      ],
+      "t0": 0.0,
+      "t1": 4.5,
+      "voice_line": "He cut a tree beside an empty road, and cars started steering right into it.",
+      "world_event": null
+    },
+    {
+      "camera": {
+        "duration_s": 5.5,
+        "move": "avance-punto-fuga",
+        "target": "la carretera recta hasta el horizonte"
+      },
+      "character": {
+        "action": "mira el árbol sin apartar la vista",
+        "emotion": "panico",
+        "pose": "conductor sentado, manos en el volante, ojos muy abiertos",
+        "prop_3d": "volante"
+      },
+      "id": "02",
+      "light": "día soleado",
+      "sfx": {
+        "file": "coche-pasando.wav",
+        "source": "freesound.org — anotar URL y licencia exactas",
+        "t0": 6.0
+      },
+      "subtitle": [
+        "The road",
+        "ran dead",
+        "straight",
+        "for miles,"
+      ],
+      "t0": 4.5,
+      "t1": 10.0,
+      "voice_line": "The road ran dead straight for miles, and the only thing beside it was this one tree.",
+      "world_event": null
+    },
+    {
+      "camera": {
+        "duration_s": 1.0,
+        "move": "whip-move",
+        "target": "el sheriff"
+      },
+      "character": {
+        "action": "señala la zanja",
+        "emotion": "enfado",
+        "pose": "sheriff de pie junto a la carretera, bigote, brazos en jarras",
+        "prop_3d": "cartel DON'T HIT THE TREE"
+      },
+      "id": "03",
+      "light": "día soleado",
+      "sfx": null,
+      "subtitle": [
+        "The sheriff",
+        "did not",
+        "laugh."
+      ],
+      "t0": 10.0,
+      "t1": 15.5,
+      "voice_line": "The sheriff did not laugh. He had pulled three drivers out of that ditch.",
+      "world_event": null
+    },
+    {
+      "camera": {
+        "duration_s": 6.0,
+        "move": "push-in",
+        "target": "las manos en el volante"
+      },
+      "character": {
+        "action": "las manos giran el volante hacia el árbol",
+        "emotion": "panico",
+        "pose": "conductor en primer plano, ojos muy abiertos, manos en el volante",
+        "prop_3d": "volante"
+      },
+      "id": "04",
+      "light": "noche lluviosa, faros",
+      "sfx": null,
+      "subtitle": [
+        "You see,",
+        "your hands",
+        "follow",
+        "your eyes."
+      ],
+      "t0": 42.0,
+      "t1": 48.0,
+      "voice_line": "You see, your hands follow your eyes.",
+      "world_event": null
+    },
+    {
+      "camera": {
+        "duration_s": 4.0,
+        "move": "dolly-out",
+        "target": "el tocón"
+      },
+      "character": {
+        "action": "un coche pasa despacio",
+        "emotion": "neutral",
+        "pose": "ningún personaje: plano general del tocón junto a la carretera",
+        "prop_3d": "tocón del árbol"
+      },
+      "id": "05",
+      "light": "día soleado",
+      "sfx": {
+        "file": "coche-pasando.wav",
+        "source": "freesound.org — anotar URL y licencia exactas",
+        "t0": 53.0
+      },
+      "subtitle": [
+        "Even when",
+        "it is",
+        "just a",
+        "stump."
+      ],
+      "t0": 52.0,
+      "t1": 61.0,
+      "voice_line": "Even when it is just a stump, drivers still slow down where it used to be.",
+      "world_event": {
+        "description": "el tocón permanece; el árbol ya no está",
+        "persists": true,
+        "t0": 52.0
+      }
+    }
+  ],
+  "sun": {
+    "azimuth_deg": 210,
+    "elevation_deg": 45,
+    "time_of_day": "día soleado, luego noche lluviosa"
+  },
+  "title": "The Instinct That Makes You Crash — el árbol junto a la carretera (ejemplo FIEL)",
+  "voice": {
+    "file": "voice.wav",
+    "words_file": "words.json"
+  },
+  "width": 608
+}
